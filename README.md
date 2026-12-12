@@ -10,19 +10,19 @@ Lumio là dự án độc lập, không liên kết với Sunmi.
 
 ## Tải về
 
-Bản mới nhất: **0.21.2** (12/12/2026) · [Trang phát hành](../../releases/latest)
+Bản mới nhất: **0.21.3** (12/12/2026) · [Trang phát hành](../../releases/latest)
 
 | Tệp | Cỡ | SHA-256 |
 |---|---|---|
-| `LumioFlasher-0.21.2.exe` | 124 376 941 byte (≈ 119 MB) | `54749fe7794d0d29ce849e5b07831bfd8b9fad288045f2501cd65b7d7b14ca9a` |
+| `LumioFlasher-0.21.3.exe` | 124 386 983 byte (≈ 119 MB) | `0ec834ce34265748d3e7c2d540a0fe0e472e0616b535a78ad264ffc70ce343f8` |
 
 Kiểm tệp trước khi chạy (PowerShell, trong thư mục chứa tệp):
 
 ```powershell
-Get-FileHash .\LumioFlasher-0.21.2.exe -Algorithm SHA256
+Get-FileHash .\LumioFlasher-0.21.3.exe -Algorithm SHA256
 ```
 
-Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.21.2 · 15911141 · 2026-12-12`.
+Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.21.3 · f7b4c330 · 2026-12-12`.
 
 **Cảnh báo của Windows:** tệp chưa có chữ ký số của nhà phát hành nên Windows có thể hiện "Windows đã bảo vệ PC của bạn". Chỉ khi SHA-256 đã khớp mới bấm **Thông tin thêm** → **Vẫn chạy**, rồi cho phép quyền quản trị (Flasher cần để cài driver USB).
 
@@ -37,9 +37,9 @@ Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lạ
 
 | Máy | ROM Lumio | Ghi chú |
 |---|---|---|
-| Sunmi V1s Ver 1 | [`v0.5.3`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.3) | |
-| Sunmi V1s Ver 2 | [`v0.5.3`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.3) | Có bảng bộ nhớ chip Samsung FN62BB |
-| Sunmi P1 (4G) Ver 1 | [`v0.5.4-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.4-p1-e1) (bản Flasher tải từ GitHub; `v0.5.3-p1-e1` là bản đã chạy trên máy thật) | Flasher tự mở khóa bộ nạp khởi động (seccfg) khi cần |
+| Sunmi V1s Ver 1 | [`v0.5.5`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.5) | |
+| Sunmi V1s Ver 2 | [`v0.5.5`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.5) | Có bảng bộ nhớ chip Samsung FN62BB |
+| Sunmi P1 (4G) Ver 1 | [`v0.5.5-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.5-p1-e1) (bản Flasher tải từ GitHub; `v0.5.3-p1-e1` là bản đã chạy trên máy thật) | Flasher tự mở khóa bộ nạp khởi động (seccfg) khi cần |
 | Sunmi P1 (4G) Ver 2 | chưa có | Flasher nhận máy và tự học bảng bộ nhớ |
 
 Flasher tự nhận đời máy và chỉ hiện các bản ROM **đã ký** hợp với máy đó. ROM và SHA-256: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
@@ -83,11 +83,11 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **LumioFlasher** is a Windows tool to **back up** and **flash Lumio ROMs** onto Sunmi V1s and Sunmi P1 (4G) point-of-sale devices, turning them into Home Assistant smart-home panels. This repository holds the releases (`.exe`), roadmap and changelog. **Source code is private.** Lumio is an independent project, not affiliated with Sunmi.
 
-**Download:** latest **0.21.2** (2026-12-12) on the [releases page](../../releases/latest). `LumioFlasher-0.21.2.exe` · 124,376,941 bytes · SHA-256 `54749fe7794d0d29ce849e5b07831bfd8b9fad288045f2501cd65b7d7b14ca9a`. Verify with `Get-FileHash .\LumioFlasher-0.21.2.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.21.2 · 15911141 · 2026-12-12`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
+**Download:** latest **0.21.3** (2026-12-12) on the [releases page](../../releases/latest). `LumioFlasher-0.21.3.exe` · 124,386,983 bytes · SHA-256 `0ec834ce34265748d3e7c2d540a0fe0e472e0616b535a78ad264ffc70ce343f8`. Verify with `Get-FileHash .\LumioFlasher-0.21.3.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.21.3 · f7b4c330 · 2026-12-12`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
 
 **Requirements:** Windows 10/11 64-bit, administrator rights, a good USB cable plugged straight into the PC, about 2 GB free (8 GB for a full P1 backup).
 
-**Supported devices:** V1s Ver 1 / Ver 2 (ROM `v0.5.3`), P1 (4G) Ver 1 (ROM `v0.5.4-p1-e1` from GitHub, `v0.5.3-p1-e1` tested on real hardware, automatic seccfg bootloader unlock). P1 (4G) Ver 2 is detected but has no published ROM yet. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
+**Supported devices:** V1s Ver 1 / Ver 2 (ROM `v0.5.5`), P1 (4G) Ver 1 (ROM `v0.5.5-p1-e1` from GitHub, `v0.5.3-p1-e1` tested on real hardware, automatic seccfg bootloader unlock). P1 (4G) Ver 2 is detected but has no published ROM yet. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
 
 **What it does:** connect (driver, chip, memory chip, board revision) → back up (Essential or Full, folder of your choice; skipping shows a Cancel / Accept warning) → choose a signed ROM (GitHub or local file) → flash (P1 bootloader unlock when needed, original seccfg kept) → verify and wait for boot.
 

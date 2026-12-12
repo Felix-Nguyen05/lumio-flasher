@@ -6,6 +6,12 @@
 
 Mới nhất ở trên. Chỉ ghi thay đổi người dùng thấy được. Mỗi bản có trang phát hành riêng (tệp, SHA-256, lỗi đã biết) trong [Releases](../../releases). Bản 0.16–0.18 đã gỡ tệp cài đặt vì có lỗ hổng bảo mật đã biết khi chạy bằng quyền quản trị (sửa ở 0.19); bản 0.20.0 là bản thử (pre-release).
 
+## 0.21.3 · 12/12/2026
+
+- **Sửa lỗi "Không xác định được bo mạch của máy"** trên máy có phân vùng proinfo không ghi đời bo: Flasher tự nhận đời máy qua bộ nạp khởi động gốc (lk) của Sunmi, đọc một lần mỗi lần kết nối. proinfo và lk mâu thuẫn thì không tự chọn.
+- **Chọn đời máy thủ công** khi vẫn chưa rõ: hộp "Chọn đời máy" chỉ liệt kê đời máy đúng chip (kèm tên mẫu), cảnh báo chọn sai sẽ mất USB/sạc và phải nạp lại qua chế độ BROM. Lựa chọn được nhớ theo máy.
+- Thông số thiết bị ghi nguồn nhận đời máy, ví dụ "V1s Ver 2 (nhận qua lk)" hoặc "(chọn thủ công)".
+
 ## 0.21.2 · 12/12/2026
 
 - **Sửa lỗi P1 (4G) không đọc được danh sách ROM trên GitHub** (từ 0.20.0 tới 0.21.1 luôn báo "Không kết nối được GitHub (… lỗi chưa lường trước)" rồi chỉ dùng bản trên máy tính). V1s không bị.
@@ -67,6 +73,7 @@ Bản thử đầu tiên có P1 (4G). Đã nạp thành công ROM 0.5.3 lên P1 
 
 Every version has its own release page (file, SHA-256, known issues) under [Releases](../../releases). Installers for 0.16–0.18 were removed because of a known security issue when run as administrator (fixed in 0.19); 0.20.0 is a test build (pre-release).
 
+- **0.21.3 (2026-12-12):** fixed "cannot identify the device board" on units whose proinfo has no board code: the board is read from Sunmi's stock bootloader (lk) image, once per connection, and a proinfo/lk conflict is never auto-resolved; when still unknown, a "Choose device revision" dialog lists only revisions of that chip (with model names) and warns that a wrong pick loses USB/charging until reflashed from BROM; the choice is remembered per device; device specs show where the board came from.
 - **0.21.2 (2026-12-12):** fixed P1 (4G) never reading the GitHub ROM list (0.20.0–0.21.1 always said "cannot reach GitHub" and fell back to local packages; V1s unaffected); a device revision with no GitHub ROM now says so instead of a connection error; P1 Ver 1 / Ver 2 share one model name, so the board is no longer guessed from the model, and Ver 2 `-p1-h1` release tags are recognised.
 - **0.21.1 (2026-12-12):** system is written as its used blocks only (P1 ROM 0.5.3: ~621 of 1536 MiB; unknown images written in full, restores always full); resume after a USB drop (only unfinished partitions rewritten, finished ones re-checked on the device); post-flash report says which partitions were sampled or read back in full, DEV full check against the signed image's SHA-256; better serial masking. Block-wise writing and resume passed independent and simulated testing; flash times on real hardware not measured yet.
 - **0.20.1 (2026-12-11):** Sunmi P1 (4G) Ver 1 / Ver 2 support; automatic seccfg bootloader unlock with progress (original seccfg kept); memory tables for V1s Ver 2 Samsung FN62BB and P1 Ver 1 FN62MB; choose the backup folder; "Skip backup?" Cancel / Accept warning on every device; no empty userdata/cache sent over USB after erase, sampled system check; clean stop when the USB cable drops (120 s, 900 s while erasing); no false "cannot reach GitHub" while busy; per-revision removed-app check; full startup animation.
