@@ -1,0 +1,99 @@
+# LumioFlasher
+
+*English: [below](#english)*
+
+> **Dành cho:** người tự nạp Lumio cho máy Sunmi của mình và kỹ thuật viên, đại lý lắp đặt cho khách. Cần một máy tính Windows và biết chạy chương trình bằng quyền quản trị; không cần biết lập trình.
+
+LumioFlasher là công cụ Windows để **sao lưu** và **nạp ROM Lumio** vào máy bán hàng Sunmi V1s và Sunmi P1 (4G), biến máy thành bảng điều khiển nhà thông minh cho Home Assistant. Kho này chứa bản phát hành (tệp `.exe`), lộ trình và lịch sử thay đổi của LumioFlasher. **Mã nguồn không công khai.**
+
+Lumio là dự án độc lập, không liên kết với Sunmi.
+
+## Tải về
+
+Bản mới nhất: **0.21.1** (12/12/2026) · [Trang phát hành](../../releases/latest)
+
+| Tệp | Cỡ | SHA-256 |
+|---|---|---|
+| `LumioFlasher-0.21.1.exe` | 124 377 854 byte (≈ 119 MB) | `5bacfb2d40c631cb65b3b7033eda531c0f65102094fa48348f3afb8571156f62` |
+
+Kiểm tệp trước khi chạy (PowerShell, trong thư mục chứa tệp):
+
+```powershell
+Get-FileHash .\LumioFlasher-0.21.1.exe -Algorithm SHA256
+```
+
+Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.21.1 · b886957d · 2026-12-12`.
+
+**Cảnh báo của Windows:** tệp chưa có chữ ký số của nhà phát hành nên Windows có thể hiện "Windows đã bảo vệ PC của bạn". Chỉ khi SHA-256 đã khớp mới bấm **Thông tin thêm** → **Vẫn chạy**, rồi cho phép quyền quản trị (Flasher cần để cài driver USB).
+
+## Yêu cầu
+
+- Windows 10 hoặc 11 bản 64-bit, quyền quản trị.
+- Cáp USB tốt, cắm thẳng vào máy tính (tránh hub).
+- Khoảng 2 GB trống cho ROM; 8 GB nếu sao lưu Toàn bộ máy P1.
+- Internet nếu muốn Flasher tự tải ROM đã ký từ GitHub; hoặc tải sẵn gói ROM về máy.
+
+## Máy hỗ trợ
+
+| Máy | ROM Lumio | Ghi chú |
+|---|---|---|
+| Sunmi V1s Ver 1 | [`v0.5.3`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.3) | |
+| Sunmi V1s Ver 2 | [`v0.5.3`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.3) | Có bảng bộ nhớ chip Samsung FN62BB |
+| Sunmi P1 (4G) Ver 1 | [`v0.5.3-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.3-p1-e1) | Flasher tự mở khóa bộ nạp khởi động (seccfg) khi cần |
+| Sunmi P1 (4G) Ver 2 | chưa có | Flasher nhận máy và tự học bảng bộ nhớ |
+
+Flasher tự nhận đời máy và chỉ hiện các bản ROM **đã ký** hợp với máy đó. ROM và SHA-256: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
+
+## Flasher làm gì
+
+1. **Kết nối:** tắt máy, giữ phím âm lượng, cắm USB; Flasher cài/kiểm driver, nhận chip, chip nhớ và đời máy.
+2. **Sao lưu:** Cần thiết (mọi phân vùng trừ dữ liệu người dùng) hoặc Toàn bộ, vào thư mục bạn chọn. Bỏ qua sao lưu luôn có hộp cảnh báo Hủy / Chấp nhận.
+3. **Chọn ROM:** tự động từ GitHub hoặc tệp trên máy tính; kiểm chữ ký và SHA-256 trước khi nạp.
+4. **Nạp:** ghi recovery, logo, boot, system, userdata; máy P1 còn khóa thì tự mở khóa (có lưu riêng seccfg gốc).
+5. **Kiểm:** đọc lại các phân vùng đã ghi, chờ máy khởi động và báo kết quả.
+
+Hướng dẫn từng bước và xử lý lỗi: [Hướng dẫn nạp](https://felixnguyen.tech/lumio/huong-dan-nap/).
+
+## Lộ trình và lịch sử
+
+- [ROADMAP.md](ROADMAP.md): đã làm, đang làm, dự kiến.
+- [CHANGELOG.md](CHANGELOG.md): thay đổi từng bản.
+
+## An toàn
+
+- Luôn sao lưu trước khi nạp lần đầu. Bỏ qua sao lưu là bạn tự chịu rủi ro hỏng máy.
+- Không nạp chéo đời máy (ROM V1s lên P1 hoặc ngược lại).
+- Nạp ROM xóa toàn bộ ứng dụng và dữ liệu đã cài trên máy.
+- Flasher chỉ nạp gói có chữ ký Lumio hợp lệ; khóa ký không bao giờ nằm trong kho này.
+
+## Báo lỗi và góp ý
+
+Gửi qua trang góp ý trên [felixnguyen.tech](https://felixnguyen.tech). Kèm tệp nhật ký của lần nạp: `%LOCALAPPDATA%\LumioFlasher\logs\<ngày>.log` (Flasher đã che số serial và địa chỉ MAC). Không gửi mật khẩu hay thông tin cá nhân.
+
+## Giấy phép
+
+Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị của bạn. Mã nguồn không công khai; không được sửa đổi, dịch ngược hay phân phối lại tệp đã sửa. Bên trong có dùng [mtkclient](https://github.com/bkerler/mtkclient) (GPL-3.0) và Qt for Python (LGPL); xem giấy phép của từng dự án đó.
+
+---
+
+## English
+
+> **For:** people flashing Lumio onto their own Sunmi device, and installers or resellers doing it for customers. You need a Windows PC and to know how to run a program as administrator; no programming needed.
+
+**LumioFlasher** is a Windows tool to **back up** and **flash Lumio ROMs** onto Sunmi V1s and Sunmi P1 (4G) point-of-sale devices, turning them into Home Assistant smart-home panels. This repository holds the releases (`.exe`), roadmap and changelog. **Source code is private.** Lumio is an independent project, not affiliated with Sunmi.
+
+**Download:** latest **0.21.1** (2026-12-12) on the [releases page](../../releases/latest). `LumioFlasher-0.21.1.exe` · 124,377,854 bytes · SHA-256 `5bacfb2d40c631cb65b3b7033eda531c0f65102094fa48348f3afb8571156f62`. Verify with `Get-FileHash .\LumioFlasher-0.21.1.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.21.1 · b886957d · 2026-12-12`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
+
+**Requirements:** Windows 10/11 64-bit, administrator rights, a good USB cable plugged straight into the PC, about 2 GB free (8 GB for a full P1 backup).
+
+**Supported devices:** V1s Ver 1 / Ver 2 (ROM `v0.5.3`), P1 (4G) Ver 1 (ROM `v0.5.3-p1-e1`, automatic seccfg bootloader unlock). P1 (4G) Ver 2 is detected but has no published ROM yet. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
+
+**What it does:** connect (driver, chip, memory chip, board revision) → back up (Essential or Full, folder of your choice; skipping shows a Cancel / Accept warning) → choose a signed ROM (GitHub or local file) → flash (P1 bootloader unlock when needed, original seccfg kept) → verify and wait for boot.
+
+**Roadmap and history:** [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md).
+
+**Safety:** always back up before the first flash; never flash across device revisions; flashing wipes all apps and data; only packages with a valid Lumio signature are flashed, and signing keys are never in this repository.
+
+**Feedback:** use the feedback page on [felixnguyen.tech](https://felixnguyen.tech) and attach `%LOCALAPPDATA%\LumioFlasher\logs\<date>.log` (serial numbers and MAC addresses are already masked).
+
+**License:** free to use for flashing Lumio onto your devices; source is private; do not modify, reverse-engineer or redistribute modified copies. Bundles [mtkclient](https://github.com/bkerler/mtkclient) (GPL-3.0) and Qt for Python (LGPL); see their licenses.

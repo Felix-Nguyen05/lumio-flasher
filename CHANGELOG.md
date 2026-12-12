@@ -1,0 +1,69 @@
+# Lịch sử thay đổi LumioFlasher
+
+*English: [below](#english)*
+
+> **Dành cho:** người dùng và kỹ thuật viên muốn biết mỗi bản Flasher thay đổi gì trước khi tải.
+
+Mới nhất ở trên. Chỉ ghi thay đổi người dùng thấy được.
+
+## 0.21.1 · 12/12/2026
+
+- **Nạp nhanh hơn:** phân vùng system chỉ ghi phần có dữ liệu thay vì cả phân vùng (ROM P1 0.5.3: khoảng 621/1536 MiB). Ảnh lạ hoặc số liệu không khớp thì tự ghi đủ như cũ; khôi phục từ bản sao lưu luôn ghi đủ.
+- **Nạp tiếp sau khi rớt cáp USB:** lần nạp sau chỉ ghi lại phân vùng chưa xong; phân vùng đã ghi và kiểm đạt lần trước (cùng máy, cùng bảng phân vùng, cùng gói) được kiểm lại trên máy rồi mới bỏ qua.
+- **Báo cáo kiểm sau khi nạp** ghi đúng phân vùng nào kiểm theo mẫu, phân vùng nào đọc lại đầy đủ; chế độ kiểm đầy đủ (DEV) so với SHA-256 của ảnh đã ký.
+- Che số serial trong nhật ký kỹ hơn.
+- Ghi chú: phần ghi theo khối và nạp tiếp đã qua kiểm thử độc lập và giả lập; chưa đo thời gian trên máy thật.
+
+## 0.20.1 · 11/12/2026
+
+- **Hỗ trợ Sunmi P1 (4G)** Ver 1 và Ver 2: nhận bo, chọn đúng ROM, đọc bản phát hành P1 trên GitHub.
+- **Tự mở khóa bộ nạp khởi động (seccfg)** trên P1 khi máy còn khóa, có thanh tiến trình; khi bỏ qua sao lưu vẫn lưu riêng seccfg gốc.
+- Bảng bộ nhớ cho V1s Ver 2 chip Samsung FN62BB (trước không nạp được) và P1 Ver 1 (FN62MB).
+- **Chọn thư mục sao lưu**; bỏ qua sao lưu luôn hiện hộp cảnh báo Hủy / Chấp nhận cho mọi máy.
+- Không gửi phần trống của userdata/cache qua USB sau khi xóa phân vùng; kiểm system theo mẫu (bản cũ mất khoảng 9 và 17 phút cho hai việc này trên P1).
+- Hết treo "Đang nạp" khi rớt cáp USB: dừng sau 120 giây không phản hồi (900 giây khi xóa) và báo lỗi thiết bị rõ ràng.
+- Hết báo nhầm "Không kết nối được GitHub" khi Flasher đang bận với máy.
+- Kiểm sau nạp so đúng danh sách ứng dụng đã gỡ của từng đời máy; hoạt ảnh khởi động đầy đủ.
+
+## 0.20.0 · 11/12/2026 (bản thử, không phát hành)
+
+Bản thử đầu tiên có P1 (4G). Đã nạp thành công ROM 0.5.3 lên P1 (4G) Ver 1 thật; lộ ra lỗi chậm và treo khi rớt cáp, sửa ở 0.20.1.
+
+## 0.19.1 · 05/12/2026
+
+- Sửa tải ROM kèm userdata từ GitHub (trước luôn hỏng ở bước tải userdata).
+
+## 0.19 · 04/12/2026
+
+- Hoạt ảnh khởi động 3D; xuất/nhập bảng bộ nhớ đã học.
+- Chỉ chạy công cụ hệ thống theo đường dẫn đầy đủ, không xóa mù thư mục tạm bằng quyền quản trị.
+
+## 0.18 · 04/12/2026
+
+- Tự học bảng bộ nhớ từ Preloader cho chip nhớ mới; báo rõ mã chip khi chưa hỗ trợ (DRAM_UNSUPPORTED).
+- So bố cục phân vùng trước khi ghi; cấm ghi phân vùng khởi động nhạy cảm; sửa cài driver.
+
+## 0.17 · 04/12/2026
+
+- Hai chế độ sao lưu: Cần thiết và Toàn bộ.
+- Màn chờ khi mở; gọi đời máy là "V1s Ver 1 / Ver 2"; tự chọn gói ROM theo bo mạch.
+- Sửa lỗi mở hai cửa sổ cùng lúc bị treo.
+
+## 0.16 và trước · 03/12/2026
+
+- Màn thông số thiết bị, một chỗ báo lỗi, bảng trạng thái màn kết nối, che dữ liệu riêng trong nhật ký, số bản và commit ở tiêu đề cửa sổ.
+
+---
+
+## English
+
+> **For:** users and installers who want to know what each Flasher version changes before downloading.
+
+- **0.21.1 (2026-12-12):** system is written as its used blocks only (P1 ROM 0.5.3: ~621 of 1536 MiB; unknown images written in full, restores always full); resume after a USB drop (only unfinished partitions rewritten, finished ones re-checked on the device); post-flash report says which partitions were sampled or read back in full, DEV full check against the signed image's SHA-256; better serial masking. Block-wise writing and resume passed independent and simulated testing; flash times on real hardware not measured yet.
+- **0.20.1 (2026-12-11):** Sunmi P1 (4G) Ver 1 / Ver 2 support; automatic seccfg bootloader unlock with progress (original seccfg kept); memory tables for V1s Ver 2 Samsung FN62BB and P1 Ver 1 FN62MB; choose the backup folder; "Skip backup?" Cancel / Accept warning on every device; no empty userdata/cache sent over USB after erase, sampled system check; clean stop when the USB cable drops (120 s, 900 s while erasing); no false "cannot reach GitHub" while busy; per-revision removed-app check; full startup animation.
+- **0.20.0 (2026-12-11, test build):** first P1 (4G) build; flashed ROM 0.5.3 onto a real P1 Ver 1; slowness and USB-drop hang fixed in 0.20.1.
+- **0.19.1 (2026-12-05):** fixed downloading ROM + userdata from GitHub.
+- **0.19 (2026-12-04):** 3D startup animation; export/import learned memory tables; safer system tool use.
+- **0.18 (2026-12-04):** learn memory tables from the Preloader, clear DRAM_UNSUPPORTED message; partition layout check; sensitive boot partitions protected; driver fixes.
+- **0.17 (2026-12-04):** Essential / Full backup modes; startup screen; "V1s Ver 1 / Ver 2" names; board-aware ROM choice; fixed double-launch hang.
+- **0.16 and earlier (2026-12-03):** device specs screen, single error surface, connect status table, log masking, version and commit in the window title.
