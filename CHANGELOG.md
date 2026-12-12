@@ -4,7 +4,7 @@
 
 > **Dành cho:** người dùng và kỹ thuật viên muốn biết mỗi bản Flasher thay đổi gì trước khi tải.
 
-Mới nhất ở trên. Chỉ ghi thay đổi người dùng thấy được.
+Mới nhất ở trên. Chỉ ghi thay đổi người dùng thấy được. Mỗi bản có trang phát hành riêng (tệp, SHA-256, lỗi đã biết) trong [Releases](../../releases). Bản 0.16–0.18 đã gỡ tệp cài đặt vì có lỗ hổng bảo mật đã biết khi chạy bằng quyền quản trị (sửa ở 0.19); bản 0.20.0 là bản thử (pre-release).
 
 ## 0.21.1 · 12/12/2026
 
@@ -58,6 +58,8 @@ Bản thử đầu tiên có P1 (4G). Đã nạp thành công ROM 0.5.3 lên P1 
 ## English
 
 > **For:** users and installers who want to know what each Flasher version changes before downloading.
+
+Every version has its own release page (file, SHA-256, known issues) under [Releases](../../releases). Installers for 0.16–0.18 were removed because of a known security issue when run as administrator (fixed in 0.19); 0.20.0 is a test build (pre-release).
 
 - **0.21.1 (2026-12-12):** system is written as its used blocks only (P1 ROM 0.5.3: ~621 of 1536 MiB; unknown images written in full, restores always full); resume after a USB drop (only unfinished partitions rewritten, finished ones re-checked on the device); post-flash report says which partitions were sampled or read back in full, DEV full check against the signed image's SHA-256; better serial masking. Block-wise writing and resume passed independent and simulated testing; flash times on real hardware not measured yet.
 - **0.20.1 (2026-12-11):** Sunmi P1 (4G) Ver 1 / Ver 2 support; automatic seccfg bootloader unlock with progress (original seccfg kept); memory tables for V1s Ver 2 Samsung FN62BB and P1 Ver 1 FN62MB; choose the backup folder; "Skip backup?" Cancel / Accept warning on every device; no empty userdata/cache sent over USB after erase, sampled system check; clean stop when the USB cable drops (120 s, 900 s while erasing); no false "cannot reach GitHub" while busy; per-revision removed-app check; full startup animation.

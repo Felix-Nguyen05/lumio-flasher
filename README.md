@@ -58,6 +58,7 @@ Hướng dẫn từng bước và xử lý lỗi: [Hướng dẫn nạp](https:/
 
 - [ROADMAP.md](ROADMAP.md): đã làm, đang làm, dự kiến.
 - [CHANGELOG.md](CHANGELOG.md): thay đổi từng bản.
+- [Các bản cũ](../../releases): 0.16 → 0.20.1, mỗi bản ghi tệp, SHA-256 và lỗi đã biết; bản cũ không còn hỗ trợ, luôn dùng bản mới nhất.
 
 ## An toàn
 
@@ -90,7 +91,7 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **What it does:** connect (driver, chip, memory chip, board revision) → back up (Essential or Full, folder of your choice; skipping shows a Cancel / Accept warning) → choose a signed ROM (GitHub or local file) → flash (P1 bootloader unlock when needed, original seccfg kept) → verify and wait for boot.
 
-**Roadmap and history:** [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md).
+**Roadmap and history:** [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md), [older releases](../../releases) (0.16 → 0.20.1, unsupported; always use the latest).
 
 **Safety:** always back up before the first flash; never flash across device revisions; flashing wipes all apps and data; only packages with a valid Lumio signature are flashed, and signing keys are never in this repository.
 
