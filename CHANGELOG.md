@@ -6,6 +6,18 @@
 
 Mới nhất ở trên. Chỉ ghi thay đổi người dùng thấy được. Mỗi bản có trang phát hành riêng (tệp, SHA-256, lỗi đã biết) trong [Releases](../../releases). Bản 0.16–0.18 đã gỡ tệp cài đặt vì có lỗ hổng bảo mật đã biết khi chạy bằng quyền quản trị (sửa ở 0.19); bản 0.20.0 là bản thử (pre-release).
 
+## 0.22.0 · 22/12/2026
+
+- **Tải ROM trong lúc sao lưu:** bản Lumio mới nhất tự tải khi máy đang sao lưu, sao lưu xong là nạp được hoặc chỉ chờ phần còn lại.
+- **Khung lỗi rõ hơn:** nói máy dừng ở việc gì, phải làm gì tiếp, và có nút làm luôn (Về bước Kết nối, Khôi phục bản sao lưu, Thử lại).
+- **Lưu gói báo lỗi:** gom nhật ký đã che và chi tiết lỗi vào một tệp để gửi hỗ trợ.
+- **Kiểm tra máy tính** chạy được trước khi cắm máy: Windows, driver USB, cổng USB, ADB, định dạng ổ sao lưu.
+- **Báo khi có bản Flasher mới.** Flasher chỉ mở trang tải, không tự cài.
+- **Sao lưu và khôi phục:** đổi thư mục vẫn thấy các bản cũ; báo trước khi ổ là FAT32, đường dẫn quá dài hoặc thiếu chỗ; Khôi phục ghi rõ loại bản sao lưu và có trả lại dữ liệu người dùng hay không.
+- **Nạp:** màn Nạp nói rõ dữ liệu trên máy sẽ bị xóa; đổi sang máy khác thì bỏ gói dữ liệu khởi tạo của máy trước và từ chối gói không đúng máy; rút cáp thì báo đúng là máy đã mất kết nối.
+- Mỗi lỗi có một câu đúng nguyên nhân: gói của đời máy khác, tệp hỏng, lỗi GitHub, ngày giờ máy tính sai.
+- Ghi chú: đã qua kiểm thử tự động và kiểm thử độc lập; chưa nạp thử bản này trên máy thật.
+
 ## 0.21.3 · 12/12/2026
 
 - **Sửa lỗi "Không xác định được bo mạch của máy"** trên máy có phân vùng proinfo không ghi đời bo: Flasher tự nhận đời máy qua bộ nạp khởi động gốc (lk) của Sunmi, đọc một lần mỗi lần kết nối. proinfo và lk mâu thuẫn thì không tự chọn.
@@ -73,6 +85,7 @@ Bản thử đầu tiên có P1 (4G). Đã nạp thành công ROM 0.5.3 lên P1 
 
 Every version has its own release page (file, SHA-256, known issues) under [Releases](../../releases). Installers for 0.16–0.18 were removed because of a known security issue when run as administrator (fixed in 0.19); 0.20.0 is a test build (pre-release).
 
+- **0.22.0 (2026-12-22):** the newest Lumio release downloads while the device is being backed up; error cards say what was running and offer the next step (back to Connect, restore the backup, retry); **Save error report** collects masked logs and details into one file; **PC check** works before a device is plugged in; a notice when a newer Flasher is out (it only opens the download page); older backups stay listed after the backup folder changes, and FAT32 drives, too long paths and missing space are refused up front; the Flash page states that device data is erased; startup data of another device is dropped or refused; a pulled cable is reported as such; wrong-device packages, damaged files, GitHub errors and a wrong PC clock each get their own message. Checked by automated and independent tests, not yet flashed on a real device.
 - **0.21.3 (2026-12-12):** fixed "cannot identify the device board" on units whose proinfo has no board code: the board is read from Sunmi's stock bootloader (lk) image, once per connection, and a proinfo/lk conflict is never auto-resolved; when still unknown, a "Choose device revision" dialog lists only revisions of that chip (with model names) and warns that a wrong pick loses USB/charging until reflashed from BROM; the choice is remembered per device; device specs show where the board came from.
 - **0.21.2 (2026-12-12):** fixed P1 (4G) never reading the GitHub ROM list (0.20.0–0.21.1 always said "cannot reach GitHub" and fell back to local packages; V1s unaffected); a device revision with no GitHub ROM now says so instead of a connection error; P1 Ver 1 / Ver 2 share one model name, so the board is no longer guessed from the model, and Ver 2 `-p1-h1` release tags are recognised.
 - **0.21.1 (2026-12-12):** system is written as its used blocks only (P1 ROM 0.5.3: ~621 of 1536 MiB; unknown images written in full, restores always full); resume after a USB drop (only unfinished partitions rewritten, finished ones re-checked on the device); post-flash report says which partitions were sampled or read back in full, DEV full check against the signed image's SHA-256; better serial masking. Block-wise writing and resume passed independent and simulated testing; flash times on real hardware not measured yet.

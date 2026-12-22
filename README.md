@@ -10,19 +10,19 @@ Lumio là dự án độc lập, không liên kết với Sunmi.
 
 ## Tải về
 
-Bản mới nhất: **0.21.3** (12/12/2026) · [Trang phát hành](../../releases/latest)
+Bản mới nhất: **0.22.0** (22/12/2026) · [Trang phát hành](../../releases/latest)
 
 | Tệp | Cỡ | SHA-256 |
 |---|---|---|
-| `LumioFlasher-0.21.3.exe` | 124 386 983 byte (≈ 119 MB) | `0ec834ce34265748d3e7c2d540a0fe0e472e0616b535a78ad264ffc70ce343f8` |
+| `LumioFlasher-0.22.0.exe` | 124 422 154 byte (≈ 119 MB) | `08ff978236e50881d930e75cf10597c4d1216431b55aeb777d8d8dcb5f96433f` |
 
 Kiểm tệp trước khi chạy (PowerShell, trong thư mục chứa tệp):
 
 ```powershell
-Get-FileHash .\LumioFlasher-0.21.3.exe -Algorithm SHA256
+Get-FileHash .\LumioFlasher-0.22.0.exe -Algorithm SHA256
 ```
 
-Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.21.3 · f7b4c330 · 2026-12-12`.
+Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.22.0 · 9b5c83e3 · 2026-12-22`.
 
 **Cảnh báo của Windows:** tệp chưa có chữ ký số của nhà phát hành nên Windows có thể hiện "Windows đã bảo vệ PC của bạn". Chỉ khi SHA-256 đã khớp mới bấm **Thông tin thêm** → **Vẫn chạy**, rồi cho phép quyền quản trị (Flasher cần để cài driver USB).
 
@@ -69,7 +69,7 @@ Hướng dẫn từng bước và xử lý lỗi: [Hướng dẫn nạp](https:/
 
 ## Báo lỗi và góp ý
 
-Gửi qua trang góp ý trên [felixnguyen.tech](https://felixnguyen.tech). Kèm tệp nhật ký của lần nạp: `%LOCALAPPDATA%\LumioFlasher\logs\<ngày>.log` (Flasher đã che số serial và địa chỉ MAC). Không gửi mật khẩu hay thông tin cá nhân.
+Gửi qua trang góp ý trên [felixnguyen.tech](https://felixnguyen.tech). Bấm **Lưu gói báo lỗi** trong Flasher rồi gửi kèm tệp đó, hoặc gửi nhật ký của lần nạp: `%LOCALAPPDATA%\LumioFlasher\logs\<ngày>.log` (Flasher đã che số serial và địa chỉ MAC). Không gửi mật khẩu hay thông tin cá nhân.
 
 ## Giấy phép
 
@@ -83,7 +83,7 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **LumioFlasher** is a Windows tool to **back up** and **flash Lumio ROMs** onto Sunmi V1s and Sunmi P1 (4G) point-of-sale devices, turning them into Home Assistant smart-home panels. This repository holds the releases (`.exe`), roadmap and changelog. **Source code is private.** Lumio is an independent project, not affiliated with Sunmi.
 
-**Download:** latest **0.21.3** (2026-12-12) on the [releases page](../../releases/latest). `LumioFlasher-0.21.3.exe` · 124,386,983 bytes · SHA-256 `0ec834ce34265748d3e7c2d540a0fe0e472e0616b535a78ad264ffc70ce343f8`. Verify with `Get-FileHash .\LumioFlasher-0.21.3.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.21.3 · f7b4c330 · 2026-12-12`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
+**Download:** latest **0.22.0** (2026-12-22) on the [releases page](../../releases/latest). `LumioFlasher-0.22.0.exe` · 124,422,154 bytes · SHA-256 `08ff978236e50881d930e75cf10597c4d1216431b55aeb777d8d8dcb5f96433f`. Verify with `Get-FileHash .\LumioFlasher-0.22.0.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.22.0 · 9b5c83e3 · 2026-12-22`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
 
 **Requirements:** Windows 10/11 64-bit, administrator rights, a good USB cable plugged straight into the PC, about 2 GB free (8 GB for a full P1 backup).
 
@@ -95,6 +95,6 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **Safety:** always back up before the first flash; never flash across device revisions; flashing wipes all apps and data; only packages with a valid Lumio signature are flashed, and signing keys are never in this repository.
 
-**Feedback:** use the feedback page on [felixnguyen.tech](https://felixnguyen.tech) and attach `%LOCALAPPDATA%\LumioFlasher\logs\<date>.log` (serial numbers and MAC addresses are already masked).
+**Feedback:** use the feedback page on [felixnguyen.tech](https://felixnguyen.tech) and attach the file made by **Save error report** in Flasher, or `%LOCALAPPDATA%\LumioFlasher\logs\<date>.log` (serial numbers and MAC addresses are already masked).
 
 **License:** free to use for flashing Lumio onto your devices; source is private; do not modify, reverse-engineer or redistribute modified copies. Bundles [mtkclient](https://github.com/bkerler/mtkclient) (GPL-3.0) and Qt for Python (LGPL); see their licenses.
