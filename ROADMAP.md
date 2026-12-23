@@ -4,9 +4,9 @@
 
 > **Dành cho:** người dùng, kỹ thuật viên và đối tác muốn biết LumioFlasher đã làm được gì, đang làm gì và sắp tới sẽ có gì.
 
-Cập nhật 22/12/2026. Mục "Dự kiến" là kế hoạch, chưa phải cam kết về ngày.
+Cập nhật 23/12/2026. Mục "Dự kiến" là kế hoạch, chưa phải cam kết về ngày.
 
-## Đã có (0.16 → 0.22.0)
+## Đã có (0.16 → 0.22.1)
 
 | Nhóm | Tính năng |
 |---|---|
@@ -22,7 +22,7 @@ Cập nhật 22/12/2026. Mục "Dự kiến" là kế hoạch, chưa phải cam 
 
 ## Đang làm
 
-- **Đo trên máy thật** tốc độ nạp của 0.22.0 (ghi system theo khối, nạp tiếp sau rớt cáp) trên V1s và P1, công bố số đo.
+- **Đo trên máy thật** tốc độ nạp của 0.22.1 (ghi system theo khối, nạp tiếp sau rớt cáp) trên V1s và P1, công bố số đo.
 - **ROM Lumio 0.5.4 cho P1 (4G) Ver 1**, kèm gói cập nhật ROM qua mạng (OTA) để máy P1 nhận bản mới từ Home Assistant mà không cần cắm máy tính.
 
 ## Dự kiến
@@ -46,11 +46,11 @@ Cập nhật 22/12/2026. Mục "Dự kiến" là kế hoạch, chưa phải cam 
 
 > **For:** users, installers and partners who want to know what LumioFlasher does today, what is in progress and what comes next.
 
-Updated 2026-12-22. "Planned" items are plans, not dated commitments.
+Updated 2026-12-23. "Planned" items are plans, not dated commitments.
 
-**Available (0.16 → 0.22.0):** Sunmi V1s Ver 1 / Ver 2 (incl. Samsung FN62BB), Sunmi P1 (4G) Ver 1, P1 (4G) Ver 2 detection; USB driver install/check, chip and memory-chip detection, learning new memory tables, partition layout check; Essential / Full backup, backup folder choice, skip-backup warning, original seccfg kept before a P1 unlock; signed packages only, from GitHub per device revision or local files, automatic P1 seccfg unlock; no empty userdata/cache over USB, system written as used blocks, sampled system check; clean stop on USB drop, resume of unfinished partitions, single-instance lock; serial/MAC/user-path masking in logs; Vietnamese/English UI, device specs screen, startup animation, version and commit in the title; PC check before plugging in, masked error report file, new-version notice, ROM download during the backup.
+**Available (0.16 → 0.22.1):** Sunmi V1s Ver 1 / Ver 2 (incl. Samsung FN62BB), Sunmi P1 (4G) Ver 1, P1 (4G) Ver 2 detection; USB driver install/check, chip and memory-chip detection, learning new memory tables, partition layout check; Essential / Full backup, backup folder choice, skip-backup warning, original seccfg kept before a P1 unlock; signed packages only, from GitHub per device revision or local files, automatic P1 seccfg unlock; no empty userdata/cache over USB, system written as used blocks, sampled system check; clean stop on USB drop, resume of unfinished partitions, single-instance lock; serial/MAC/user-path masking in logs; Vietnamese/English UI, device specs screen, startup animation, version and commit in the title; PC check before plugging in, masked error report file, new-version notice, ROM download during the backup.
 
-**In progress:** real-hardware flash timings for 0.22.0 on V1s and P1; Lumio ROM 0.5.4 for P1 (4G) Ver 1 with an over-the-air ROM update package served through Home Assistant.
+**In progress:** real-hardware flash timings for 0.22.1 on V1s and P1; Lumio ROM 0.5.4 for P1 (4G) Ver 1 with an over-the-air ROM update package served through Home Assistant.
 
 **Planned:** ROM for P1 (4G) Ver 2 (needs hardware testing); Authenticode signing to remove the SmartScreen warning (pending a code-signing certificate decision); more MediaTek POS models after a dump and safety review (research).
 
