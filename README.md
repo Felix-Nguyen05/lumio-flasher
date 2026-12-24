@@ -42,7 +42,7 @@ Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lạ
 | Sunmi V1s Ver 1 | [`v0.5.5`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.5) | |
 | Sunmi V1s Ver 2 | [`v0.5.5`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.5) | Có bảng bộ nhớ chip Samsung FN62BB |
 | Sunmi P1 (4G) Ver 1 | [`v0.5.5-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.5-p1-e1) (bản Flasher tải từ GitHub; `v0.5.3-p1-e1` là bản đã chạy trên máy thật) | Flasher tự mở khóa bộ nạp khởi động (seccfg) khi cần |
-| Sunmi P1 (4G) Ver 2 | chưa có | Flasher nhận máy và tự học bảng bộ nhớ |
+| Sunmi P1 (4G) Ver 2 | [`v0.5.6-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.6-p1-h1) (bản thử) | Dùng LumioFlasher 0.22.2. ROM mới khởi động được trên một máy thật, chưa kiểm hết tính năng; máy khác vẫn có thể không lên được: hãy đọc hết ghi chú phát hành rồi mới nạp |
 
 Flasher tự nhận đời máy và chỉ hiện các bản ROM **đã ký** hợp với máy đó. ROM và SHA-256: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
 
@@ -91,7 +91,7 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **Requirements:** Windows 10/11 64-bit, administrator rights, a good USB cable plugged straight into the PC, about 2 GB free (8 GB for a full P1 backup).
 
-**Supported devices:** V1s Ver 1 / Ver 2 (ROM `v0.5.5`), P1 (4G) Ver 1 (ROM `v0.5.5-p1-e1` from GitHub, `v0.5.3-p1-e1` tested on real hardware, automatic seccfg bootloader unlock). P1 (4G) Ver 2 is detected but has no published ROM yet. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
+**Supported devices:** V1s Ver 1 / Ver 2 (ROM `v0.5.5`), P1 (4G) Ver 1 (ROM `v0.5.5-p1-e1` from GitHub, `v0.5.3-p1-e1` tested on real hardware, automatic seccfg bootloader unlock). P1 (4G) Ver 2 has a trial ROM, [`v0.5.6-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v0.5.6-p1-h1): use LumioFlasher 0.22.2. It has started on one real device so far and is not fully checked; another device may still not start, so read its release notes before installing. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
 
 **What it does:** connect (driver, chip, memory chip, board revision) → back up (Essential or Full, folder of your choice; skipping shows a Cancel / Accept warning) → choose a signed ROM (GitHub or local file) → flash (P1 bootloader unlock when needed, original seccfg kept) → verify and wait for boot.
 

@@ -10,7 +10,7 @@ Cập nhật 24/12/2026. Mục "Dự kiến" là kế hoạch, chưa phải cam 
 
 | Nhóm | Tính năng |
 |---|---|
-| Máy | Sunmi V1s Ver 1, V1s Ver 2 (kể cả chip Samsung FN62BB); Sunmi P1 (4G) Ver 1; nhận P1 (4G) Ver 2 |
+| Máy | Sunmi V1s Ver 1, V1s Ver 2 (kể cả chip Samsung FN62BB); Sunmi P1 (4G) Ver 1; P1 (4G) Ver 2 (ROM bản thử) |
 | Kết nối | Tự cài/kiểm driver USB, nhận chip và chip nhớ, tự học bảng bộ nhớ chip mới, so bố cục phân vùng |
 | Sao lưu | Cần thiết / Toàn bộ, chọn thư mục, cảnh báo khi bỏ qua, lưu riêng seccfg trước khi mở khóa P1 |
 | Nạp | Chỉ gói có chữ ký Lumio; tự tải từ GitHub theo đời máy hoặc dùng tệp trên máy tính; tự mở khóa seccfg trên P1 |
@@ -24,12 +24,13 @@ Cập nhật 24/12/2026. Mục "Dự kiến" là kế hoạch, chưa phải cam 
 
 - **Đo trên máy thật** tốc độ nạp của 0.22.2 (ghi system theo khối, nạp tiếp sau rớt cáp) trên V1s và P1, công bố số đo.
 - **Thử trên máy thật gói cập nhật ROM qua mạng (OTA) cho P1 (4G) Ver 1**, để máy nhận bản mới từ Home Assistant mà không cần cắm máy tính.
+- **Kiểm ROM bản thử 0.5.6 cho P1 (4G) Ver 2 trên máy thật.** Bản này đã khởi động được trên một máy.
 
 ## Dự kiến
 
 | Mục | Mô tả | Trạng thái |
 |---|---|---|
-| ROM cho P1 (4G) Ver 2 | Dựng và kiểm ROM cho bo Ver 2, Flasher đã nhận máy | Cần máy thật để kiểm |
+| ROM chính thức cho P1 (4G) Ver 2 | Thay cho bản thử `v0.5.6-p1-h1` | Chờ bản thử đạt trên máy thật |
 | Chữ ký số cho exe | Ký Authenticode để Windows không còn cảnh báo SmartScreen | Chờ quyết định mua chứng thư ký mã |
 | Thêm dòng máy | Nghiên cứu máy POS khác (chip MediaTek) sau khi có bản dump và kiểm an toàn | Nghiên cứu |
 
@@ -48,10 +49,10 @@ Cập nhật 24/12/2026. Mục "Dự kiến" là kế hoạch, chưa phải cam 
 
 Updated 2026-12-24. "Planned" items are plans, not dated commitments.
 
-**Available (0.16 → 0.22.2):** Sunmi V1s Ver 1 / Ver 2 (incl. Samsung FN62BB), Sunmi P1 (4G) Ver 1, P1 (4G) Ver 2 detection; USB driver install/check, chip and memory-chip detection, learning new memory tables, partition layout check; Essential / Full backup, backup folder choice, skip-backup warning, original seccfg kept before a P1 unlock; signed packages only, from GitHub per device revision or local files, automatic P1 seccfg unlock; no empty userdata/cache over USB, system written as used blocks, sampled system check; clean stop on USB drop, resume of unfinished partitions, single-instance lock; serial/MAC/user-path masking in logs; Vietnamese/English UI, device specs screen, startup animation, version and commit in the title; PC check before plugging in, masked error report file, new-version notice, ROM download during the backup.
+**Available (0.16 → 0.22.2):** Sunmi V1s Ver 1 / Ver 2 (incl. Samsung FN62BB), Sunmi P1 (4G) Ver 1, P1 (4G) Ver 2 (trial ROM); USB driver install/check, chip and memory-chip detection, learning new memory tables, partition layout check; Essential / Full backup, backup folder choice, skip-backup warning, original seccfg kept before a P1 unlock; signed packages only, from GitHub per device revision or local files, automatic P1 seccfg unlock; no empty userdata/cache over USB, system written as used blocks, sampled system check; clean stop on USB drop, resume of unfinished partitions, single-instance lock; serial/MAC/user-path masking in logs; Vietnamese/English UI, device specs screen, startup animation, version and commit in the title; PC check before plugging in, masked error report file, new-version notice, ROM download during the backup.
 
-**In progress:** real-hardware flash timings for 0.22.2 on V1s and P1; real-hardware trials of the over-the-air ROM update for P1 (4G) Ver 1, served through Home Assistant.
+**In progress:** real-hardware flash timings for 0.22.2 on V1s and P1; real-hardware trials of the over-the-air ROM update for P1 (4G) Ver 1, served through Home Assistant; checks of the 0.5.6 trial ROM for P1 (4G) Ver 2, which has started on one real device.
 
-**Planned:** ROM for P1 (4G) Ver 2 (needs hardware testing); Authenticode signing to remove the SmartScreen warning (pending a code-signing certificate decision); more MediaTek POS models after a dump and safety review (research).
+**Planned:** an official ROM for P1 (4G) Ver 2 to replace the trial `v0.5.6-p1-h1` (once the trial passes on real devices); Authenticode signing to remove the SmartScreen warning (pending a code-signing certificate decision); more MediaTek POS models after a dump and safety review (research).
 
 **Constant principles:** signed packages only; backup always offered and skipping must be confirmed; never flash across device revisions; no personal data collected, logs masked before saving.
