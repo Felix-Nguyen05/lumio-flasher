@@ -6,6 +6,14 @@
 
 Mới nhất ở trên. Chỉ ghi thay đổi người dùng thấy được. Mỗi bản có trang phát hành riêng (tệp, SHA-256, lỗi đã biết) trong [Releases](../../releases). Bản 0.16–0.18 đã gỡ tệp cài đặt vì có lỗ hổng bảo mật đã biết khi chạy bằng quyền quản trị (sửa ở 0.19); bản 0.20.0 là bản thử (pre-release).
 
+## 0.22.2 · 24/12/2026
+
+- **Sửa lỗi vẫn báo "Lumio chưa phát hành ROM" dù ROM đã có trên GitHub**, khi Flasher mở từ trước lúc có ROM. Nay mỗi lần bạn quay lại bước Chọn ROM, Flasher tự tìm lại.
+- **Mạng có lại thì tự tìm lại:** từng mất mạng hoặc bị GitHub giới hạn lượt tải ở bước Chọn ROM, bạn quay lại bước đó là Flasher tìm lại trên GitHub, không chỉ hiện các bản trên máy tính như trước.
+- Bạn đã tự chọn tệp hoặc mở **Trên máy tính** thì Flasher giữ nguyên lựa chọn đó.
+- Ngoài hai lỗi trên, bản này giống hệt 0.22.1, kể cả lỗi đã biết sau khi cáp chập chờn và các lưu ý khi nạp P1 (4G).
+- Ghi chú: đã qua kiểm thử tự động và kiểm thử độc lập. Chưa nạp thử bản này trên máy thật.
+
 ## 0.22.1 · 23/12/2026
 
 Bản này cho người nạp Sunmi P1 (4G). Không đổi gì cho V1s.
@@ -97,6 +105,7 @@ Bản thử đầu tiên có P1 (4G). Đã nạp thành công ROM 0.5.3 lên P1 
 
 Every version has its own release page (file, SHA-256, known issues) under [Releases](../../releases). Installers for 0.16–0.18 were removed because of a known security issue when run as administrator (fixed in 0.19); 0.20.0 is a test build (pre-release).
 
+- **0.22.2 (2026-12-24):** a Flasher window opened before a new ROM came out no longer keeps saying "Lumio has not released a ROM": it looks on GitHub again each time you come back to the Choose ROM step, also after the network was down or GitHub was limiting downloads. A file you picked yourself, or **On this PC**, stays selected. Otherwise the same as 0.22.1, including its known issue after an unstable cable and its warnings for the P1 (4G). Checked by the automated suite and an independent tester; not yet used to install on a real device.
 - **0.22.1 (2026-12-23):** for the Sunmi P1 (4G); nothing changes for the V1s. An unlocked device can be installed again with its older backup (0.22.0 always stopped at the unlock); if the boot lock is only partly open, Flasher stops, writes nothing further and asks you to send the log to Lumio, as long as the backup folder of that device is still on this PC, while older versions may go on installing; Restore checks this too; a question before installing over a USB 1.1 link; a separate confirmation box for trial ROMs; support for the memory used in the P1 (4G) Ver 2, including devices with a Kingston chip. **Did the cable drop during the unlock while an older version was installing Lumio on a P1 (4G)?** Do not install again and do not restore, not even with this version; leave the backup folder as it is and contact Lumio first. Known issue: after the cable was unstable once, Flasher may not connect to the device again; if that happens, stop and send that day's log file to Lumio. Checked by the automated suite and an independent tester; not yet used to install on a real device.
 - **0.22.0 (2026-12-22):** the newest Lumio release downloads while the device is being backed up; error cards say what was running and offer the next step (back to Connect, restore the backup, retry); **Save error report** collects masked logs and details into one file; **PC check** works before a device is plugged in; a notice when a newer Flasher is out (it only opens the download page); older backups stay listed after the backup folder changes, and FAT32 drives, too long paths and missing space are refused up front; the Flash page states that device data is erased; startup data of another device is dropped or refused; a pulled cable is reported as such; wrong-device packages, damaged files, GitHub errors and a wrong PC clock each get their own message. Checked by automated and independent tests, not yet flashed on a real device.
 - **0.21.3 (2026-12-12):** fixed "cannot identify the device board" on units whose proinfo has no board code: the board is read from Sunmi's stock bootloader (lk) image, once per connection, and a proinfo/lk conflict is never auto-resolved; when still unknown, a "Choose device revision" dialog lists only revisions of that chip (with model names) and warns that a wrong pick loses USB/charging until reflashed from BROM; the choice is remembered per device; device specs show where the board came from.

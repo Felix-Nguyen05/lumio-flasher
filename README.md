@@ -10,21 +10,21 @@ Lumio là dự án độc lập, không liên kết với Sunmi.
 
 ## Tải về
 
-Bản mới nhất: **0.22.1** (23/12/2026) · [Trang phát hành](../../releases/latest)
+Bản mới nhất: **0.22.2** (24/12/2026) · [Trang phát hành](../../releases/latest)
 
 | Tệp | Cỡ | SHA-256 |
 |---|---|---|
-| `LumioFlasher-0.22.1.exe` | 124 507 503 byte (≈ 119 MB) | `446cdc6592f6b2081cab2eda021291eb426da9c304a519217d54d01fcaae0d9e` |
+| `LumioFlasher-0.22.2.exe` | 124 506 735 byte (≈ 119 MB) | `e99c63191520dfdad637947cb7fee55945ab2984fdaf8bf3d62b2a88f13d2089` |
 
 Kiểm tệp trước khi chạy (PowerShell, trong thư mục chứa tệp):
 
 ```powershell
-Get-FileHash .\LumioFlasher-0.22.1.exe -Algorithm SHA256
+Get-FileHash .\LumioFlasher-0.22.2.exe -Algorithm SHA256
 ```
 
-Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.22.1 · 615ff956 · 2026-12-23`.
+Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.22.2 · 145e8a3c · 2026-12-24`.
 
-**Nạp Sunmi P1 (4G):** bản cũ có thể nạp tiếp khi bước mở khóa chưa trọn, nên hãy dùng 0.22.1. Đọc phần rủi ro ở [Trang phát hành](../../releases/latest) trước khi nạp lần đầu.
+**Nạp Sunmi P1 (4G):** bản cũ hơn 0.22.1 có thể nạp tiếp khi bước mở khóa chưa trọn, đừng dùng các bản đó. Đọc phần rủi ro ở [Trang phát hành](../../releases/latest) trước khi nạp lần đầu.
 
 **Cảnh báo của Windows:** tệp chưa có chữ ký số của nhà phát hành nên Windows có thể hiện "Windows đã bảo vệ PC của bạn". Chỉ khi SHA-256 đã khớp mới bấm **Thông tin thêm** → **Vẫn chạy**, rồi cho phép quyền quản trị (Flasher cần để cài driver USB).
 
@@ -85,9 +85,9 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **LumioFlasher** is a Windows tool to **back up** and **flash Lumio ROMs** onto Sunmi V1s and Sunmi P1 (4G) point-of-sale devices, turning them into Home Assistant smart-home panels. This repository holds the releases (`.exe`), roadmap and changelog. **Source code is private.** Lumio is an independent project, not affiliated with Sunmi.
 
-**Download:** latest **0.22.1** (2026-12-23) on the [releases page](../../releases/latest). `LumioFlasher-0.22.1.exe` · 124,507,503 bytes · SHA-256 `446cdc6592f6b2081cab2eda021291eb426da9c304a519217d54d01fcaae0d9e`. Verify with `Get-FileHash .\LumioFlasher-0.22.1.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.22.1 · 615ff956 · 2026-12-23`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
+**Download:** latest **0.22.2** (2026-12-24) on the [releases page](../../releases/latest). `LumioFlasher-0.22.2.exe` · 124,506,735 bytes · SHA-256 `e99c63191520dfdad637947cb7fee55945ab2984fdaf8bf3d62b2a88f13d2089`. Verify with `Get-FileHash .\LumioFlasher-0.22.2.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.22.2 · 145e8a3c · 2026-12-24`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
 
-**Sunmi P1 (4G):** older versions may go on installing when the unlock is not complete, so use 0.22.1. Read the risk note on the [releases page](../../releases/latest) before the first install.
+**Sunmi P1 (4G):** versions older than 0.22.1 may go on installing when the unlock is not complete, so do not use them. Read the risk note on the [releases page](../../releases/latest) before the first install.
 
 **Requirements:** Windows 10/11 64-bit, administrator rights, a good USB cable plugged straight into the PC, about 2 GB free (8 GB for a full P1 backup).
 
