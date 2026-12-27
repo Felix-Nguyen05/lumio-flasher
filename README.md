@@ -39,10 +39,10 @@ Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lạ
 
 | Máy | ROM Lumio | Ghi chú |
 |---|---|---|
-| Sunmi V1s Ver 1 | [`v1.0.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0) | 1.0.0, chưa nạp thử trên máy thật |
-| Sunmi V1s Ver 2 | [`v1.0.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0) | 1.0.0, bản thử trước khi phát hành đã chạy trên máy thật. Có bảng bộ nhớ chip Samsung FN62BB |
-| Sunmi P1 (4G) Ver 1 | [`v1.0.0-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-e1) | 1.0.0, bản thử trước khi phát hành đã chạy trên máy thật. Flasher tự mở khóa bộ nạp khởi động (seccfg) khi cần |
-| Sunmi P1 (4G) Ver 2 | [`v1.0.0-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-h1) | **Bản thử** 1.0.0, chưa nạp thử trên máy thật. Đọc ghi chú phát hành trước khi nạp |
+| Sunmi V1s Ver 1 | [`v1.0.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0) | Chính thức 1.0.0, chưa nạp thử trên máy thật |
+| Sunmi V1s Ver 2 | [`v1.0.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0) | Chính thức 1.0.0, đã chạy trên máy thật. Có bảng bộ nhớ chip Samsung FN62BB |
+| Sunmi P1 (4G) Ver 1 | [`v1.0.0-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-e1) | Chính thức 1.0.0, bản dựng trước ngày phát hành đã chạy trên máy thật. Flasher tự mở khóa bộ nạp khởi động (seccfg) khi cần |
+| Sunmi P1 (4G) Ver 2 | [`v1.0.0-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-h1) | Chính thức 1.0.0, đã nạp trên máy của khách và chạy tốt. Flasher 0.22.3 trở xuống còn ghi "Bản thử": đó là chữ cũ |
 
 Flasher tự nhận đời máy và chỉ hiện các bản ROM **đã ký** hợp với máy đó. ROM và SHA-256: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
 
@@ -91,7 +91,7 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **Requirements:** Windows 10/11 64-bit, administrator rights, a good USB cable plugged straight into the PC, about 2 GB free (8 GB for a full P1 backup).
 
-**Supported devices:** V1s Ver 1 / Ver 2 (ROM [`v1.0.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0)), P1 (4G) Ver 1 (ROM [`v1.0.0-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-e1), automatic seccfg bootloader unlock) and P1 (4G) Ver 2 (**test release** [`v1.0.0-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-h1)). Pre-release test builds of 1.0.0 have run on a real V1s Ver 2 and a real P1 (4G) Ver 1; 1.0.0 has not been installed on a real V1s Ver 1 or P1 (4G) Ver 2 yet, so read the release notes and back up first. Use LumioFlasher 0.22.2 or later. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
+**Supported devices:** V1s Ver 1 / Ver 2 (ROM [`v1.0.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0)), P1 (4G) Ver 1 (ROM [`v1.0.0-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-e1), automatic seccfg bootloader unlock) and P1 (4G) Ver 2 (ROM [`v1.0.0-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-h1)). 1.0.0 is the official release for all four models: installed on a customer's device and runs well (P1 (4G) Ver 2), has run on a real V1s Ver 2, the build made before release day has run on a real device (P1 (4G) Ver 1), and has not been installed on a real V1s Ver 1 yet. Read the release notes and back up first. LumioFlasher 0.22.3 and earlier still says "Trial build" for the P1 (4G) Ver 2; that wording is out of date. Use LumioFlasher 0.22.2 or later. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
 
 **What it does:** show the newest ROM for every model before anything is plugged in → connect (driver, chip, memory chip, board revision) → back up (Essential or Full, folder of your choice; skipping shows a Cancel / Accept warning) → choose a signed ROM (GitHub or local file) → flash (P1 bootloader unlock when needed, original seccfg kept) → verify and wait for boot.
 
