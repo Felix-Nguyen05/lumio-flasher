@@ -10,19 +10,19 @@ Lumio là dự án độc lập, không liên kết với Sunmi.
 
 ## Tải về
 
-Bản mới nhất: **0.22.2** (24/12/2026) · [Trang phát hành](../../releases/latest)
+Bản mới nhất: **0.22.3** (27/12/2026) · [Trang phát hành](../../releases/latest)
 
 | Tệp | Cỡ | SHA-256 |
 |---|---|---|
-| `LumioFlasher-0.22.2.exe` | 124 506 735 byte (≈ 119 MB) | `e99c63191520dfdad637947cb7fee55945ab2984fdaf8bf3d62b2a88f13d2089` |
+| `LumioFlasher-0.22.3.exe` | 124 785 881 byte (≈ 119 MB) | `f82ea430464b2f4c0975e7f88b70a801cc5bfcc48cd5f6ca8ed40410ad2103fb` |
 
 Kiểm tệp trước khi chạy (PowerShell, trong thư mục chứa tệp):
 
 ```powershell
-Get-FileHash .\LumioFlasher-0.22.2.exe -Algorithm SHA256
+Get-FileHash .\LumioFlasher-0.22.3.exe -Algorithm SHA256
 ```
 
-Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.22.2 · 145e8a3c · 2026-12-24`.
+Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.22.3 · 4ed148a62 · 2026-12-27`.
 
 **Nạp Sunmi P1 (4G):** bản cũ hơn 0.22.1 có thể nạp tiếp khi bước mở khóa chưa trọn, đừng dùng các bản đó. Đọc phần rủi ro ở [Trang phát hành](../../releases/latest) trước khi nạp lần đầu.
 
@@ -48,7 +48,7 @@ Flasher tự nhận đời máy và chỉ hiện các bản ROM **đã ký** h�
 
 ## Flasher làm gì
 
-1. **Kết nối:** tắt máy, giữ phím âm lượng, cắm USB; Flasher cài/kiểm driver, nhận chip, chip nhớ và đời máy.
+1. **Kết nối:** màn đầu cho thấy ROM mới nhất của từng đời máy, chưa cần cắm máy. Tắt máy, giữ phím âm lượng, cắm USB; Flasher cài/kiểm driver, nhận chip, chip nhớ và đời máy.
 2. **Sao lưu:** Cần thiết (mọi phân vùng trừ dữ liệu người dùng) hoặc Toàn bộ, vào thư mục bạn chọn. Bỏ qua sao lưu luôn có hộp cảnh báo Hủy / Chấp nhận.
 3. **Chọn ROM:** tự động từ GitHub hoặc tệp trên máy tính; kiểm chữ ký và SHA-256 trước khi nạp.
 4. **Nạp:** ghi recovery, logo, boot, system, userdata; máy P1 còn khóa thì tự mở khóa (có lưu riêng seccfg gốc).
@@ -85,7 +85,7 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **LumioFlasher** is a Windows tool to **back up** and **flash Lumio ROMs** onto Sunmi V1s and Sunmi P1 (4G) point-of-sale devices, turning them into Home Assistant smart-home panels. This repository holds the releases (`.exe`), roadmap and changelog. **Source code is private.** Lumio is an independent project, not affiliated with Sunmi.
 
-**Download:** latest **0.22.2** (2026-12-24) on the [releases page](../../releases/latest). `LumioFlasher-0.22.2.exe` · 124,506,735 bytes · SHA-256 `e99c63191520dfdad637947cb7fee55945ab2984fdaf8bf3d62b2a88f13d2089`. Verify with `Get-FileHash .\LumioFlasher-0.22.2.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.22.2 · 145e8a3c · 2026-12-24`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
+**Download:** latest **0.22.3** (2026-12-27) on the [releases page](../../releases/latest). `LumioFlasher-0.22.3.exe` · 124,785,881 bytes · SHA-256 `f82ea430464b2f4c0975e7f88b70a801cc5bfcc48cd5f6ca8ed40410ad2103fb`. Verify with `Get-FileHash .\LumioFlasher-0.22.3.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.22.3 · 4ed148a62 · 2026-12-27`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
 
 **Sunmi P1 (4G):** versions older than 0.22.1 may go on installing when the unlock is not complete, so do not use them. Read the risk note on the [releases page](../../releases/latest) before the first install.
 
@@ -93,7 +93,7 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **Supported devices:** V1s Ver 1 / Ver 2 (ROM [`v1.0.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0)), P1 (4G) Ver 1 (ROM [`v1.0.0-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-e1), automatic seccfg bootloader unlock) and P1 (4G) Ver 2 (**test release** [`v1.0.0-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.0.0-p1-h1)). Pre-release test builds of 1.0.0 have run on a real V1s Ver 2 and a real P1 (4G) Ver 1; 1.0.0 has not been installed on a real V1s Ver 1 or P1 (4G) Ver 2 yet, so read the release notes and back up first. Use LumioFlasher 0.22.2 or later. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
 
-**What it does:** connect (driver, chip, memory chip, board revision) → back up (Essential or Full, folder of your choice; skipping shows a Cancel / Accept warning) → choose a signed ROM (GitHub or local file) → flash (P1 bootloader unlock when needed, original seccfg kept) → verify and wait for boot.
+**What it does:** show the newest ROM for every model before anything is plugged in → connect (driver, chip, memory chip, board revision) → back up (Essential or Full, folder of your choice; skipping shows a Cancel / Accept warning) → choose a signed ROM (GitHub or local file) → flash (P1 bootloader unlock when needed, original seccfg kept) → verify and wait for boot.
 
 **Roadmap and history:** [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md), [older releases](../../releases) (0.16 → 0.20.1, unsupported; always use the latest).
 
