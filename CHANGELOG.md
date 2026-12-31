@@ -6,6 +6,18 @@
 
 Mới nhất ở trên. Chỉ ghi thay đổi người dùng thấy được. Mỗi bản có trang phát hành riêng (tệp, SHA-256, lỗi đã biết) trong [Releases](../../releases). Bản 0.16–0.18 đã gỡ tệp cài đặt vì có lỗ hổng bảo mật đã biết khi chạy bằng quyền quản trị (sửa ở 0.19); bản 0.20.0 là bản thử (pre-release).
 
+## 0.23.0 · 01/01/2027
+
+- **Hình máy trong vỏ Lumio V91, dùng chung cho V1s và P1 (4G).** Phim chỉ từng động tác: tháo máy khỏi đế, rút giắc 5 V, tìm phím sau lưng, giữ hai phím + và −, cắm cáp, rồi buông. Phím phải nhấn được khoanh sáng.
+- **Biết màn hình máy phải hiện gì ở mỗi bước.** Lúc nạp màn hình máy tối đen là đúng.
+- Máy còn vỏ Sunmi vẫn dùng hình cũ: chọn ở dòng **Vỏ máy**, bước Kết nối.
+- P1 (4G) được nhắc riêng: phải gắn pin và tắt hẳn máy rồi mới giữ hai phím.
+- Thẻ ROM ghi ngày phát hành; số bản, ngày phát và dấu bản thử lấy từ GitHub, giữ được khi mất mạng.
+- P1 (4G) Ver 2 không còn bị ghi "Bản thử" và không còn ô xác nhận thừa.
+- Gói tiện ích Home Assistant đi kèm lên bản 0.6.0.
+- Lỗi đã biết sau khi cáp chập chờn và các lưu ý khi nạp P1 (4G) vẫn như 0.22.3.
+- Ghi chú: đã qua kiểm thử tự động. Chưa nạp thử bản này trên máy thật.
+
 ## 0.22.3 · 27/12/2026
 
 - **Thấy ngay ROM Lumio mới nhất mà chưa cần cắm máy:** màn đầu ghi số bản và ngày phát cho cả bốn đời máy. Mất mạng thì hiện số đã xem lần trước hoặc báo chưa nối được, rồi tự thử lại. Vừa có ROM mới thì màn này có thể chậm tối đa một giờ; bước Chọn ROM luôn hỏi GitHub.
@@ -115,6 +127,7 @@ Bản thử đầu tiên có P1 (4G). Đã nạp thành công ROM 0.5.3 lên P1 
 
 Every version has its own release page (file, SHA-256, known issues) under [Releases](../../releases). Installers for 0.16–0.18 were removed because of a known security issue when run as administrator (fixed in 0.19); 0.20.0 is a test build (pre-release).
 
+- **0.23.0 (2027-01-01):** the device is drawn in the Lumio V91 case, shared by the V1s and the P1 (4G); the animation shows every move (take it off its base, pull the 5 V plug, find the keys on the back, hold + and − together, plug the cable in, let go) with the keys to press ringed, and each step says what the device's own screen shows. A device still in its Sunmi case keeps the earlier pictures: choose it in the **Case** row of the Connect step. The P1 (4G) gets its own reminder: battery fitted and device switched off before you hold the keys. ROM cards show the release date; version, date and trial mark come from GitHub and stay when you are offline. The P1 (4G) Ver 2 is no longer called a trial build and no longer asks for the extra confirmation. The bundled Home Assistant integration is 0.6.0. The known issue after an unstable cable and the warnings for the P1 (4G) are the same as in 0.22.3. Checked by the automated suite; not yet used to install on a real device.
 - **0.22.3 (2026-12-27):** the first screen shows the newest Lumio ROM and its release date for all four models with no device plugged in; offline it shows what it saw last time or says it could not check, and retries by itself (right after a new ROM comes out it can be up to an hour behind; the Choose ROM step always asks GitHub). If the device already runs Lumio, Flasher reminds you to back up to Home Assistant first, because installing erases its pages and settings. A V1s package from 1.0.0 on without its recovery part is refused before anything is written. The box that accepts a trial ROM is no longer hidden in a low window. The bundled Home Assistant integration is 0.5.20. The known issue after an unstable cable and the warnings for the P1 (4G) are the same as in 0.22.2. Checked by the automated suite and an independent tester; not yet used to install on a real device.
 - **0.22.2 (2026-12-24):** a Flasher window opened before a new ROM came out no longer keeps saying "Lumio has not released a ROM": it looks on GitHub again each time you come back to the Choose ROM step, also after the network was down or GitHub was limiting downloads. A file you picked yourself, or **On this PC**, stays selected. Otherwise the same as 0.22.1, including its known issue after an unstable cable and its warnings for the P1 (4G). Checked by the automated suite and an independent tester; not yet used to install on a real device.
 - **0.22.1 (2026-12-23):** for the Sunmi P1 (4G); nothing changes for the V1s. An unlocked device can be installed again with its older backup (0.22.0 always stopped at the unlock); if the boot lock is only partly open, Flasher stops, writes nothing further and asks you to send the log to Lumio, as long as the backup folder of that device is still on this PC, while older versions may go on installing; Restore checks this too; a question before installing over a USB 1.1 link; a separate confirmation box for trial ROMs; support for the memory used in the P1 (4G) Ver 2, including devices with a Kingston chip. **Did the cable drop during the unlock while an older version was installing Lumio on a P1 (4G)?** Do not install again and do not restore, not even with this version; leave the backup folder as it is and contact Lumio first. Known issue: after the cable was unstable once, Flasher may not connect to the device again; if that happens, stop and send that day's log file to Lumio. Checked by the automated suite and an independent tester; not yet used to install on a real device.
