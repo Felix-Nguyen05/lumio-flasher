@@ -6,7 +6,7 @@
 
 Cập nhật 01/01/2027. Mục "Dự kiến" là kế hoạch, chưa phải cam kết về ngày.
 
-## Đã có (0.16 → 0.23.0)
+## Đã có (0.16 → 0.24.0)
 
 | Nhóm | Tính năng |
 |---|---|
@@ -16,13 +16,13 @@ Cập nhật 01/01/2027. Mục "Dự kiến" là kế hoạch, chưa phải cam 
 | Nạp | Chỉ gói có chữ ký Lumio; tự tải từ GitHub theo đời máy hoặc dùng tệp trên máy tính; tự mở khóa seccfg trên P1 |
 | Tốc độ | Không gửi vùng trống userdata/cache, system chỉ ghi phần có dữ liệu, kiểm system theo mẫu |
 | Ổn định | Dừng rõ ràng khi rớt cáp, nạp tiếp phần chưa xong, khóa một phiên bản chạy, không xóa mù tệp bằng quyền quản trị |
-| Hỗ trợ | Kiểm tra máy tính trước khi cắm máy, gói báo lỗi đã che dữ liệu riêng, báo khi có bản Flasher mới, tải ROM trong lúc sao lưu, hiện ROM mới nhất của từng đời máy ngay ở màn đầu, nhắc sao lưu lên Home Assistant trước khi nạp |
+| Hỗ trợ | Kiểm tra máy tính trước khi cắm máy, gói báo lỗi đã che dữ liệu riêng, báo khi có bản Flasher mới và tự cập nhật trong ứng dụng, tải ROM trong lúc sao lưu, hiện ROM mới nhất của từng đời máy ngay ở màn đầu, nhắc sao lưu lên Home Assistant trước khi nạp |
 | Riêng tư | Che serial, MAC, đường dẫn người dùng trong nhật ký |
 | Giao diện | Song ngữ Việt/Anh, màn thông số thiết bị, phim hướng dẫn tháo máy và giữ phím theo vỏ Lumio V91 hoặc vỏ Sunmi, lời nhắc màn hình máy phải hiện gì, hoạt ảnh khởi động, số bản và commit ở tiêu đề |
 
 ## Đang làm
 
-- **Đo trên máy thật** tốc độ nạp của 0.23.0 (ghi system theo khối, nạp tiếp sau rớt cáp) trên V1s và P1, công bố số đo.
+- **Đo trên máy thật** tốc độ nạp của 0.24.0 (ghi system theo khối, nạp tiếp sau rớt cáp) trên V1s và P1, công bố số đo.
 - **Thử trên máy thật gói cập nhật ROM qua mạng (OTA) cho P1 (4G) Ver 1**, để máy nhận bản mới từ Home Assistant mà không cần cắm máy tính.
 
 ## Dự kiến
@@ -47,9 +47,9 @@ Cập nhật 01/01/2027. Mục "Dự kiến" là kế hoạch, chưa phải cam 
 
 Updated 2027-01-01. "Planned" items are plans, not dated commitments.
 
-**Available (0.16 → 0.23.0):** Sunmi V1s Ver 1 / Ver 2 (incl. Samsung FN62BB), Sunmi P1 (4G) Ver 1, P1 (4G) Ver 2; USB driver install/check, chip and memory-chip detection, learning new memory tables, partition layout check; Essential / Full backup, backup folder choice, skip-backup warning, original seccfg kept before a P1 unlock; signed packages only, from GitHub per device revision or local files, automatic P1 seccfg unlock; no empty userdata/cache over USB, system written as used blocks, sampled system check; clean stop on USB drop, resume of unfinished partitions, single-instance lock; serial/MAC/user-path masking in logs; Vietnamese/English UI, device specs screen, step-by-step animation for the Lumio V91 case or the Sunmi case, a note on what the device's own screen shows, startup animation, version and commit in the title; PC check before plugging in, masked error report file, new-version notice, ROM download during the backup, newest ROM per model on the first screen, reminder to back up to Home Assistant before installing.
+**Available (0.16 → 0.24.0):** Sunmi V1s Ver 1 / Ver 2 (incl. Samsung FN62BB), Sunmi P1 (4G) Ver 1, P1 (4G) Ver 2; USB driver install/check, chip and memory-chip detection, learning new memory tables, partition layout check; Essential / Full backup, backup folder choice, skip-backup warning, original seccfg kept before a P1 unlock; signed packages only, from GitHub per device revision or local files, automatic P1 seccfg unlock; no empty userdata/cache over USB, system written as used blocks, sampled system check; clean stop on USB drop, resume of unfinished partitions, single-instance lock; serial/MAC/user-path masking in logs; Vietnamese/English UI, device specs screen, step-by-step animation for the Lumio V91 case or the Sunmi case, a note on what the device's own screen shows, startup animation, version and commit in the title; PC check before plugging in, masked error report file, new-version notice with an update inside the app, ROM download during the backup, newest ROM per model on the first screen, reminder to back up to Home Assistant before installing.
 
-**In progress:** real-hardware flash timings for 0.23.0 on V1s and P1; real-hardware trials of the over-the-air ROM update for P1 (4G) Ver 1, served through Home Assistant.
+**In progress:** real-hardware flash timings for 0.24.0 on V1s and P1; real-hardware trials of the over-the-air ROM update for P1 (4G) Ver 1, served through Home Assistant.
 
 **Planned:** Authenticode signing to remove the SmartScreen warning (pending a code-signing certificate decision); more MediaTek POS models after a dump and safety review (research).
 

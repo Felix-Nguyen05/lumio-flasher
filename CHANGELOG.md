@@ -6,6 +6,16 @@
 
 Mới nhất ở trên. Chỉ ghi thay đổi người dùng thấy được. Mỗi bản có trang phát hành riêng (tệp, SHA-256, lỗi đã biết) trong [Releases](../../releases). Bản 0.16–0.18 đã gỡ tệp cài đặt vì có lỗ hổng bảo mật đã biết khi chạy bằng quyền quản trị (sửa ở 0.19); bản 0.20.0 là bản thử (pre-release).
 
+## 0.24.0 · 01/01/2027
+
+- **Tự báo khi có bản mới:** Flasher xem trên GitHub lúc mở và sáu giờ một lần; muốn xem ngay thì bấm **Kiểm tra bản mới** trong menu.
+- **Cập nhật ngay trong ứng dụng:** bấm **Cập nhật ngay**, Flasher tải bản mới, kiểm chữ ký Lumio, mở thử, rồi tự chuyển sang bản mới và xóa tệp cũ. Mất mạng hay tải hỏng thì bản đang dùng vẫn nguyên.
+- Không cập nhật trong lúc đang sao lưu, nạp, khôi phục hay cài Home Assistant.
+- Đang dùng 0.23.0 trở về trước thì phải tải tay bản này một lần.
+- Gói tiện ích Home Assistant đi kèm lên bản 0.8.1.
+- Lỗi đã biết sau khi cáp chập chờn và các lưu ý khi nạp P1 (4G) vẫn như 0.23.0.
+- Ghi chú: đã qua kiểm thử tự động. Chưa nạp thử bản này trên máy thật.
+
 ## 0.23.0 · 01/01/2027
 
 - **Hình máy trong vỏ Lumio V91, dùng chung cho V1s và P1 (4G).** Phim chỉ từng động tác: tháo máy khỏi đế, rút giắc 5 V, tìm phím sau lưng, giữ hai phím + và −, cắm cáp, rồi buông. Phím phải nhấn được khoanh sáng.
@@ -127,6 +137,7 @@ Bản thử đầu tiên có P1 (4G). Đã nạp thành công ROM 0.5.3 lên P1 
 
 Every version has its own release page (file, SHA-256, known issues) under [Releases](../../releases). Installers for 0.16–0.18 were removed because of a known security issue when run as administrator (fixed in 0.19); 0.20.0 is a test build (pre-release).
 
+- **0.24.0 (2027-01-01):** Flasher tells you about a new version by itself (when it opens, every six hours, or from **Check for a new version** in the menu) and updates inside the app: **Update now** downloads it, checks Lumio's signature, test-runs it, switches over and removes the old file; if anything goes wrong the version you have stays as it is. It never updates while backing up, flashing, restoring or setting up Home Assistant. On 0.23.0 or older, download this version by hand once. The bundled Home Assistant integration is 0.8.1. The known issue after an unstable cable and the warnings for the P1 (4G) are the same as in 0.23.0. Checked by the automated suite; not yet used to install on a real device.
 - **0.23.0 (2027-01-01):** the device is drawn in the Lumio V91 case, shared by the V1s and the P1 (4G); the animation shows every move (take it off its base, pull the 5 V plug, find the keys on the back, hold + and − together, plug the cable in, let go) with the keys to press ringed, and each step says what the device's own screen shows. A device still in its Sunmi case keeps the earlier pictures: choose it in the **Case** row of the Connect step. The P1 (4G) gets its own reminder: battery fitted and device switched off before you hold the keys. ROM cards show the release date; version, date and trial mark come from GitHub and stay when you are offline. The P1 (4G) Ver 2 is no longer called a trial build and no longer asks for the extra confirmation. The bundled Home Assistant integration is 0.6.0. The known issue after an unstable cable and the warnings for the P1 (4G) are the same as in 0.22.3. Checked by the automated suite; not yet used to install on a real device.
 - **0.22.3 (2026-12-27):** the first screen shows the newest Lumio ROM and its release date for all four models with no device plugged in; offline it shows what it saw last time or says it could not check, and retries by itself (right after a new ROM comes out it can be up to an hour behind; the Choose ROM step always asks GitHub). If the device already runs Lumio, Flasher reminds you to back up to Home Assistant first, because installing erases its pages and settings. A V1s package from 1.0.0 on without its recovery part is refused before anything is written. The box that accepts a trial ROM is no longer hidden in a low window. The bundled Home Assistant integration is 0.5.20. The known issue after an unstable cable and the warnings for the P1 (4G) are the same as in 0.22.2. Checked by the automated suite and an independent tester; not yet used to install on a real device.
 - **0.22.2 (2026-12-24):** a Flasher window opened before a new ROM came out no longer keeps saying "Lumio has not released a ROM": it looks on GitHub again each time you come back to the Choose ROM step, also after the network was down or GitHub was limiting downloads. A file you picked yourself, or **On this PC**, stays selected. Otherwise the same as 0.22.1, including its known issue after an unstable cable and its warnings for the P1 (4G). Checked by the automated suite and an independent tester; not yet used to install on a real device.
