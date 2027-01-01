@@ -41,10 +41,10 @@ Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lạ
 
 | Máy | ROM Lumio | Ghi chú |
 |---|---|---|
-| Sunmi V1s Ver 1 | [`v1.2.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0) | Chính thức 1.2.0, chưa nạp thử trên máy thật |
-| Sunmi V1s Ver 2 | [`v1.2.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0) | Chính thức 1.2.0, đã chạy trên máy thật. Có bảng bộ nhớ chip Samsung FN62BB |
-| Sunmi P1 (4G) Ver 1 | [`v1.2.0-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0-p1-e1) | Chính thức 1.2.0, chưa nạp thử trên máy thật; bản dựng trước 1.0.0 đã chạy trên máy thật. Flasher tự mở khóa bộ nạp khởi động (seccfg) khi cần |
-| Sunmi P1 (4G) Ver 2 | [`v1.2.0-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0-p1-h1) | Chính thức 1.2.0, chưa nạp thử trên máy thật; 1.0.0 đã nạp trên máy của khách và chạy tốt. Flasher 0.22.3 trở xuống còn ghi "Bản thử": đó là chữ cũ |
+| Sunmi V1s Ver 1 | [`v1.2.1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.1) | Chính thức 1.2.1, chưa nạp thử trên máy thật |
+| Sunmi V1s Ver 2 | [`v1.2.1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.1) | Chính thức 1.2.1, đã chạy trên một máy thật, thời gian thử ngắn. Có bảng bộ nhớ chip Samsung FN62BB |
+| Sunmi P1 (4G) Ver 1 | [`v1.2.1-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.1-p1-e1) | Chính thức 1.2.1, đã chạy trên một máy thật (lên từ bản trước qua mạng), thời gian thử ngắn. Flasher tự mở khóa bộ nạp khởi động (seccfg) khi cần |
+| Sunmi P1 (4G) Ver 2 | [`v1.2.1-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.1-p1-h1) | Chính thức 1.2.1, chưa nạp thử trên máy thật; 1.0.0 đã nạp trên máy của khách và chạy tốt. Flasher 0.22.3 trở xuống còn ghi "Bản thử": đó là chữ cũ |
 
 Flasher tự nhận đời máy và chỉ hiện các bản ROM **đã ký** hợp với máy đó. ROM và SHA-256: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
 
@@ -95,7 +95,7 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **Requirements:** Windows 10/11 64-bit, administrator rights, a good USB cable plugged straight into the PC, about 2 GB free (8 GB for a full P1 backup).
 
-**Supported devices:** V1s Ver 1 / Ver 2 (ROM [`v1.2.0`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0)), P1 (4G) Ver 1 (ROM [`v1.2.0-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0-p1-e1), automatic seccfg bootloader unlock) and P1 (4G) Ver 2 (ROM [`v1.2.0-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0-p1-h1)). 1.2.0 is the official release for all four models. It has run on a real V1s Ver 2 and has not been installed on the other three models yet; on the P1 (4G), 1.0.0 runs well on a customer's Ver 2 and a build made before 1.0.0 has run on a real Ver 1. Read the release notes and back up first. LumioFlasher 0.22.3 and earlier still says "Trial build" for the P1 (4G) Ver 2; that wording is out of date. Use LumioFlasher 0.22.2 or later. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
+**Supported devices:** V1s Ver 1 / Ver 2 (ROM [`v1.2.1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.1)), P1 (4G) Ver 1 (ROM [`v1.2.1-p1-e1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.1-p1-e1), automatic seccfg bootloader unlock) and P1 (4G) Ver 2 (ROM [`v1.2.1-p1-h1`](https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.1-p1-h1)). 1.2.1 is the official release for all four models. It has run on one real V1s Ver 2 and one real P1 (4G) Ver 1 (updated over the network) for a short time; on the V1s Ver 1 and P1 (4G) Ver 2 it has been tested in a virtual machine only. 1.0.0 runs well on a customer's P1 (4G) Ver 2. Read the release notes and back up first. LumioFlasher 0.22.3 and earlier still says "Trial build" for the P1 (4G) Ver 2; that wording is out of date. Use LumioFlasher 0.22.2 or later. ROMs and checksums: [lumio-releases](https://github.com/Felix-Nguyen05/lumio-releases/releases).
 
 **What it does:** show the newest ROM for every model before anything is plugged in → connect, guided by an animation for the Lumio V91 case or the Sunmi case (driver, chip, memory chip, board revision) → back up (Essential or Full, folder of your choice; skipping shows a Cancel / Accept warning) → choose a signed ROM (GitHub or local file) → flash (P1 bootloader unlock when needed, original seccfg kept) → verify and wait for boot.
 
