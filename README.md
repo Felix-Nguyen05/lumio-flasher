@@ -10,19 +10,19 @@ Lumio là dự án độc lập, không liên kết với Sunmi.
 
 ## Tải về
 
-Bản mới nhất: **0.24.0** (01/01/2027) · [Trang phát hành](../../releases/latest)
+Bản mới nhất: **0.25.0** (02/01/2027) · [Trang phát hành](../../releases/latest)
 
 | Tệp | Cỡ | SHA-256 |
 |---|---|---|
-| `LumioFlasher-0.24.0.exe` | 131 551 545 byte (≈ 125 MB) | `97805a9910cf3091d5d0e964272ac7e0c5ee9795228b004d975f17a896297388` |
+| `LumioFlasher-0.25.0.exe` | 132 951 736 byte (≈ 127 MB) | `df94568d41e598b5a2c3d8f5d63bf4ac2ed952996baf8260e515bf3569d71f5a` |
 
 Kiểm tệp trước khi chạy (PowerShell, trong thư mục chứa tệp):
 
 ```powershell
-Get-FileHash .\LumioFlasher-0.24.0.exe -Algorithm SHA256
+Get-FileHash .\LumioFlasher-0.25.0.exe -Algorithm SHA256
 ```
 
-Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.24.0 · 926dbdc40 · 2027-01-01`.
+Kết quả phải đúng SHA-256 ở trên. Không khớp thì xóa, tải lại, **không chạy**. Tiêu đề cửa sổ phải ghi `Lumio Flasher · 0.25.0 · e7257d7f2 · 2027-01-01`.
 
 **Cập nhật về sau:** từ 0.24.0, Flasher tự báo khi có bản mới và cập nhật ngay trong ứng dụng, có kiểm chữ ký Lumio. Đang dùng 0.23.0 trở về trước thì tải tay một lần.
 
@@ -87,7 +87,7 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **LumioFlasher** is a Windows tool to **back up** and **flash Lumio ROMs** onto Sunmi V1s and Sunmi P1 (4G) point-of-sale devices, turning them into Home Assistant smart-home panels. This repository holds the releases (`.exe`), roadmap and changelog. **Source code is private.** Lumio is an independent project, not affiliated with Sunmi.
 
-**Download:** latest **0.24.0** (2027-01-01) on the [releases page](../../releases/latest). `LumioFlasher-0.24.0.exe` · 131,551,545 bytes · SHA-256 `97805a9910cf3091d5d0e964272ac7e0c5ee9795228b004d975f17a896297388`. Verify with `Get-FileHash .\LumioFlasher-0.24.0.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.24.0 · 926dbdc40 · 2027-01-01`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
+**Download:** latest **0.25.0** (2027-01-02) on the [releases page](../../releases/latest). `LumioFlasher-0.25.0.exe` · 132,951,736 bytes · SHA-256 `df94568d41e598b5a2c3d8f5d63bf4ac2ed952996baf8260e515bf3569d71f5a`. Verify with `Get-FileHash .\LumioFlasher-0.25.0.exe -Algorithm SHA256`; the window title must read `Lumio Flasher · 0.25.0 · e7257d7f2 · 2027-01-01`. The exe has no publisher code signature yet: only after the SHA-256 matches, click **More info** → **Run anyway** in Windows SmartScreen, then allow administrator access.
 
 **Later updates:** from 0.24.0 on, Flasher tells you about a new version and updates itself after checking Lumio's signature. On 0.23.0 or older, download by hand once.
 
