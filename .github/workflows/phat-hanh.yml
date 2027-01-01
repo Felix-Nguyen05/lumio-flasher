@@ -1,0 +1,46 @@
+# Nút "Phát hành": GitHub tự tạo bản phát hành từ gói ĐÃ KÝ nằm trên một nhánh của kho này. Không có khóa ký ở đây.
+# Chỉ chạy khi người có quyền ghi vào kho bấm "Run workflow". Nguồn: lumio-panel, tools/release/phat_hanh.
+name: Phát hành
+
+on:
+  workflow_dispatch:
+    inputs:
+      nhanh:
+        description: Nhánh chứa gói (Claude đưa tên)
+        required: true
+        type: string
+      buoc:
+        description: "Bước: kiem = chỉ kiểm, nhap = bản nháp, cong-khai = cho khách thấy, xoa-nhap = bỏ bản nháp, go-cua = gỡ khẩn cập nhật qua mạng"
+        required: true
+        type: choice
+        default: kiem
+        options: [kiem, nhap, cong-khai, xoa-nhap, go-cua]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phat-hanh
+  cancel-in-progress: false
+
+jobs:
+  phat-hanh:
+    if: github.ref == 'refs/heads/main'   # the tool always comes from main, never from the order branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/heads/${{ inputs.nhanh }}
+          path: goi
+          persist-credentials: false
+      - name: Phát hành
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUOC: ${{ inputs.buoc }}
+        run: python3 -I .github/phat-hanh/phat_hanh.py goi/don "$BUOC"
