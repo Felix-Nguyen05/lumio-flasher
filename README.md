@@ -56,7 +56,7 @@ Flasher tự nhận đời máy và chỉ hiện các bản ROM **đã ký** h�
 4. **Nạp:** ghi recovery, logo, boot, system, userdata; máy P1 còn khóa thì tự mở khóa (có lưu riêng seccfg gốc).
 5. **Kiểm:** đọc lại các phân vùng đã ghi, chờ máy khởi động và báo kết quả.
 
-Hướng dẫn từng bước và xử lý lỗi: [Hướng dẫn nạp](https://felixnguyen.tech/lumio/huong-dan-nap/).
+Hướng dẫn từng bước có phim, chọn đúng ROM và xử lý lỗi: [lumio.felixnguyen.tech/lumioflasher](https://lumio.felixnguyen.tech/lumioflasher/).
 
 ## Lộ trình và lịch sử
 
@@ -73,7 +73,7 @@ Hướng dẫn từng bước và xử lý lỗi: [Hướng dẫn nạp](https:/
 
 ## Báo lỗi và góp ý
 
-Gửi qua trang góp ý trên [felixnguyen.tech](https://felixnguyen.tech). Bấm **Lưu gói báo lỗi** trong Flasher rồi gửi kèm tệp đó, hoặc gửi nhật ký của lần nạp: `%LOCALAPPDATA%\LumioFlasher\logs\<ngày>.log` (Flasher đã che số serial và địa chỉ MAC). Không gửi mật khẩu hay thông tin cá nhân.
+Gửi qua [trang góp ý](https://felixnguyen.tech/gop-y-lumio/). Bấm **Lưu gói báo lỗi** trong Flasher rồi gửi kèm tệp đó, hoặc gửi nhật ký của lần nạp: `%LOCALAPPDATA%\LumioFlasher\logs\<ngày>.log` (Flasher đã che số serial và địa chỉ MAC). Không gửi mật khẩu hay thông tin cá nhân.
 
 ## Giấy phép
 
@@ -99,10 +99,12 @@ Bản phát hành được dùng miễn phí để nạp Lumio lên thiết bị
 
 **What it does:** show the newest ROM for every model before anything is plugged in → connect, guided by an animation for the Lumio V91 case or the Sunmi case (driver, chip, memory chip, board revision) → back up (Essential or Full, folder of your choice; skipping shows a Cancel / Accept warning) → choose a signed ROM (GitHub or local file) → flash (P1 bootloader unlock when needed, original seccfg kept) → verify and wait for boot.
 
+**Step-by-step guide:** animated steps, the right ROM for each device and troubleshooting at [lumio.felixnguyen.tech/en/lumioflasher](https://lumio.felixnguyen.tech/en/lumioflasher/).
+
 **Roadmap and history:** [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md), [older releases](../../releases) (0.16 → 0.20.1, unsupported; always use the latest).
 
 **Safety:** always back up before the first flash; never flash across device revisions; flashing wipes all apps and data; only packages with a valid Lumio signature are flashed, and signing keys are never in this repository.
 
-**Feedback:** use the feedback page on [felixnguyen.tech](https://felixnguyen.tech) and attach the file made by **Save error report** in Flasher, or `%LOCALAPPDATA%\LumioFlasher\logs\<date>.log` (serial numbers and MAC addresses are already masked).
+**Feedback:** use the [feedback page](https://felixnguyen.tech/en/lumio-feedback/) and attach the file made by **Save error report** in Flasher, or `%LOCALAPPDATA%\LumioFlasher\logs\<date>.log` (serial numbers and MAC addresses are already masked).
 
 **License:** free to use for flashing Lumio onto your devices; source is private; do not modify, reverse-engineer or redistribute modified copies. Bundles [mtkclient](https://github.com/bkerler/mtkclient) (GPL-3.0) and Qt for Python (LGPL); see their licenses.
